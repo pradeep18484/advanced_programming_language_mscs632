@@ -1,2 +1,4 @@
 *.class
 assignment_5/cpp/ride_sharing
+results_*.txt
+assignment_6/go/dataprocessor
